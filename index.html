@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>CYBER FEST 2026 | Будущее кода начинается здесь</title>
+    <!-- Премиум шрифты -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-cyber-glow">
+    <div class="glow-spot spot-1"></div>
+    <div class="glow-spot spot-2"></div>
+</div>
+
+<div class="container">
+    <header class="header">
+        <div class="logo">CYBER FEST <span>2026</span></div>
+        <div class="nav-menu">
+            <a href="#program" class="nav-link">Программа</a>
+            <a href="#speakers" class="nav-link">Спикеры</a>
+            <a href="#register" class="nav-link">Регистрация</a>
+            <div id="authContainer">
+                <button class="btn-outline" id="openLoginBtn">Вход в кабинет</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">CYBER FEST 2026 · 10–12 Сентября</div>
+            <h1 class="hero-title">Будущее кода<br>начинается здесь</h1>
+            <div class="hero-sub">Москва, Digital Art Space · Билеты с VR-доступом и AI-нетворкинг</div>
+            <button class="cta-button" id="heroTicketBtn">Забронировать билет</button>
+        </div>
+        <div class="hero-visual">
+            <div class="geo-composition">
+                <div class="orbit-ring"></div>
+                <div class="orbit-ring orbit-ring2"></div>
+                <div class="core-glow"></div>
+                <div class="neon-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="program" class="section">
+        <h2 class="section-title">Код-революция в 3 дня</h2>
+        <div class="section-sub">AI, Web3, Кибербезопасность — иммерсивный опыт будущего</div>
+        <div class="cards-grid">
+            <div class="program-card"><div class="card-icon">{Neural}</div><div class="card-day">День 1 · Искусственный интеллект</div><div class="card-desc">Генеративные модели, LLM, AI-агенты. Кейсы лидеров индустрии 2026.</div></div>
+            <div class="program-card"><div class="card-icon">Web3</div><div class="card-day">День 2 · Web3 & Metaverse</div><div class="card-desc">Децентрализация, смарт-контракты, футуристичные миры будущего.</div></div>
+            <div class="program-card"><div class="card-icon">0x7F</div><div class="card-day">День 3 · Кибербезопасность</div><div class="card-desc">Постквантовая криптография, этичный хакинг и защита AI-систем.</div></div>
+        </div>
+    </section>
+
+    <section id="speakers" class="section">
+        <h2 class="section-title">Говорят лидеры индустрии</h2>
+        <div class="section-sub">Визуонеры и создатели технологий следующего поколения</div>
+        <div class="speakers-scroll" id="speakersScroll">
+            <div class="speaker-card">
+                <div class="speaker-avatar">АР</div>
+                <div class="speaker-name">Алиса Рэй</div>
+                <div class="speaker-company">CTO, NeuralX</div>
+            </div>
+            <div class="speaker-card">
+                <div class="speaker-avatar">ДВ</div>
+                <div class="speaker-name">Дмитрий Вектор</div>
+                <div class="speaker-company">Tech Lead, QuantumSoft</div>
+            </div>
+            <div class="speaker-card">
+                <div class="speaker-avatar">ЕК</div>
+                <div class="speaker-name">Елена Кибернетикс</div>
+                <div class="speaker-company">CEO, CryptoFuture</div>
+            </div>
+            <div class="speaker-card">
+                <div class="speaker-avatar">МЧ</div>
+                <div class="speaker-name">Маркус Чен</div>
+                <div class="speaker-company">AI Research, OpenAI</div>
+            </div>
+            <div class="speaker-card">
+                <div class="speaker-avatar">СБ</div>
+                <div class="speaker-name">София Блэк</div>
+                <div class="speaker-company">DevRel, Web3 Foundation</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="register" class="section">
+        <div class="form-card">
+            <div class="form-text"><h3>Подпишись на кибер-новости</h3><p style="color: var(--text-muted); margin-top: 8px;">Эксклюзивные анонсы, промокоды и инсайты 2026</p></div>
+            <div class="form-group">
+                <div class="input-field"><label>Имя</label><input type="text" id="userName" placeholder="Алексей Код"></div>
+                <div class="input-field"><label>Email</label><input type="email" id="userEmail" placeholder="hello@cyberfuture.com"></div>
+                <button class="subscribe-btn" id="subscribeBtn">Подписаться</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="copyright">© 2026 CYBER FEST · Все права защищены. Код за пределами реальности</div>
+        <div class="socials"><a href="#" class="social-link">X (Twitter)</a><a href="#" class="social-link">Telegram</a><a href="#" class="social-link">Discord</a><a href="#" class="social-link">Instagram</a></div>
+    </footer>
+</div>
+
+<!-- Модальное окно входа -->
+<div id="loginModal" class="modal">
+    <div class="modal-content">
+        <span class="modal-close" id="closeModalBtn">&times;</span>
+        <div class="modal-title">Кибер-доступ 2026</div>
+        <div class="modal-sub">Войдите в личный кабинет, чтобы управлять билетами</div>
+        <div class="input-group"><label>Логин / Email</label><input type="text" id="loginEmail" placeholder="incoming@cyberfest.com"></div>
+        <div class="input-group"><label>Пароль</label><input type="password" id="loginPassword" placeholder="••••••••"></div>
+        <button class="login-modal-btn" id="performLoginBtn">Войти в систему</button>
+        <div class="demo-hint">⚡ Демо-доступ: любая почта + пароль "code2026"</div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
